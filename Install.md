@@ -23,7 +23,7 @@ without install.
 Currently they are not installed automatically. You should put `qwechat.desktop`
 to `$XDG_DATA_HOME/applications` and put `qwechat.png` to `$XDG_DATA_HOME/icons`.
 
-The `$XDG_DATA_HOME` usually is `HOME/.local/share`.
+The `$XDG_DATA_HOME` usually is `$HOME/.local/share`.
 
 If you didn't install `qwechat` script, you should change `Exec` value in
 `qwechat.desktop` to `python3 $PATH_TO_QWECHAT/qwechat/app.py`.
