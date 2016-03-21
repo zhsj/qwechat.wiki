@@ -2,6 +2,6 @@
 
 * [x] Hide to systray
 * [x] Notification
-* [ ] Persistent cookie
+* [x] Persistent cookie
 * [ ] Paste picture
 * [ ] Messages history
